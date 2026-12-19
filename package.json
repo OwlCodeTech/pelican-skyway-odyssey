@@ -1,0 +1,20 @@
+{
+  "name": "pelican-skyway-odyssey",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pelican Skyway Odyssey — Interactive 3D Three.js WebGL Showcase featuring Analytical 2-Bone IK, Verlet Scarf & Soft-Body Pouch Physics, Closed-Spline Floating Viaduct World, Custom GLSL Sky & Cloud Sea Shaders, AI-Generated Art/Music/Voice, Post-Processing Bloom, and Sky-Fish Gameplay",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.174.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}
